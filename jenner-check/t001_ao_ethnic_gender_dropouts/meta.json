@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ao_ethnic_gender_dropouts",
+  "source_file": "STAT6250-02_s17-team-5_project1_data_analysis_by_AO.sas",
+  "source_blob_sha": "39a46f91af25a23727eb6c7f54f0e31aeefbca96",
+  "source_commit": "f51ae7fbd36aaf670da7b72e2f03c4d2a7a516fa",
+  "notes": "AO's analysis file runs three research questions (top-3 ethnic groups by mean DTOT, five-number summary of DTOT by GENDER, D9xD12 cross-tab with PROC FORMAT bins) against project1_analytic_file, a dataset the original file's %include chain never actually produces (the companion data-prep script builds dropout_analytic_file instead, and pulls a 15MB CSV over PROC HTTP from the CA Dept. of Education dropout-by-school extract). This bundle inlines a 20-row synthetic sample with the same column layout as the real CSV (CDS_CODE, ETHNIC, ETHNIC_DESC, GENDER, E7-E12/ETOT, D7-D12/DTOT) built as project1_analytic_file directly, and keeps every PROC step from the original AO file unmodified."
+}
