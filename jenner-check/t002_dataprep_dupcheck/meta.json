@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_dataprep_dupcheck",
+  "source_file": "STAT6250-02_s17-team-5_project1_data_preparation.sas",
+  "source_blob_sha": "15e19b18beed1671297ca282e05d44201962ccbc",
+  "source_commit": "f51ae7fbd36aaf670da7b72e2f03c4d2a7a516fa",
+  "notes": "Data-prep file's duplicate-key check (PROC SORT NODUPKEY by CDS_CODE/ETHNIC/GENDER) and the dropout_analytic_file build/PROC PRINT, run against a 10-row inline sample (one row deliberately duplicated on the composite key) built with the same column layout as the real dropout_dataset_2015_2016.csv this file normally pulls over PROC HTTP. One correction applied: the original RETAIN/KEEP statements list each character column as 'NAME $', but $ after a name isn't part of RETAIN/KEEP syntax (SAS 9.4 docs confirm it's legal only in INPUT/LENGTH/ATTRIB) and real SAS 9.4 rejects it there too -- so the $ markers were dropped from both lists, column order and membership otherwise unchanged. The disconnected dead DATA/SET/INPUT block between the original PROC IMPORT and the dedup check (wrote to an unnamed dataset nothing downstream read) was not reproduced."
+}

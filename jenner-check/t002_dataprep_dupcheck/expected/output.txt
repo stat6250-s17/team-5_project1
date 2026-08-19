@@ -1,0 +1,14 @@
+                               Dropouts Statewide (CA) by County/District/School 2015-16
+
+  Obs       CDS_CODE  COUNTY       DISTRICT       SCHOOL  CHARTER_SCHOOL  SOC  SOCType  EdOpsCode  EdOpsName  EILCode     EILName  STATUS  ETHNIC  GENDER  E7  E8  E9  E10  E11  E12  EUS  ETOT  D7  D8  D9  D10  D11  D12  DUS  DTOT
+    1  1611190000001  Alpine  AlpineUnified  AlpineElem   N                66  Active           0  Active           1  Elementary  Active  2       M        1   1   0    1    0    0    0     1   0   0   0    0    0    0    0     0
+    2  1611190000001  Alpine  AlpineUnified  AlpineElem   N                66  Active           0  Active           1  Elementary  Active  5       M        1   1   0    1    0    1    0     2   0   0   0    1    0    1    0     2
+    3  1611190000001  Alpine  AlpineUnified  AlpineElem   N                66  Active           0  Active           1  Elementary  Active  5       F        0   0   1    0    0    0    0     1   0   0   0    0    0    0    0     0
+    4  1611190000001  Alpine  AlpineUnified  AlpineElem   N                66  Active           0  Active           1  Elementary  Active  5       F        0   0   1    0    0    0    0     1   0   0   0    0    0    0    0     0
+    5  1611270000001  Amador  AmadorUnified  AmadorHigh   N                66  Active           0  Active           3  High        Active  2       M        0   0   0    1    0    0    0     1   0   0   0    0    0    0    0     0
+    6  1611270000001  Amador  AmadorUnified  AmadorHigh   N                66  Active           0  Active           3  High        Active  5       M        2   1   1    2    1    1    0     3   0   0   1    0    0    1    0     2
+    7  1611270000001  Amador  AmadorUnified  AmadorHigh   N                66  Active           0  Active           3  High        Active  7       F        0   0   0    0    0    1    0     1   0   0   0    0    0    0    0     0
+    8  1611430000001  Butte   ButteUnified   ButteMiddle  N                66  Active           0  Active           2  Middle      Active  0       F        0   0   0    0    1    0    0     1   0   0   0    0    0    0    0     0
+    9  1611430000001  Butte   ButteUnified   ButteMiddle  N                66  Active           0  Active           2  Middle      Active  2       F        1   0   0    0    0    0    0     0   0   0   0    0    0    0    0     0
+   10  1611430000001  Butte   ButteUnified   ButteMiddle  N                66  Active           0  Active           2  Middle      Active  3       M        0   0   1    0    0    0    0     1   0   0   0    0    0    0    0     0
+

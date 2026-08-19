@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T01:18:03Z",
+  "_captured_run_id": "r_0ca4846cc1f64b3ea5fa1121cf8c0882",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dropout_raw (10 rows, 30 columns).",
+    "NOTE: 1 duplicate observations were output to DUPOUT dataset.",
+    "NOTE: 1 duplicate observations were deleted.",
+    "NOTE: Wrote dropout_analytic_file (10 rows, 30 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 30 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
